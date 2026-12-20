@@ -14,11 +14,19 @@ The website's own code is not published.
 
 Add `https://ascendantchart.com/mcp` as a remote MCP server (Streamable HTTP, no sign-in). Steps for each client: [ascendantchart.com/connect](https://ascendantchart.com/connect). Gemini CLI: `gemini extensions install https://github.com/solcarty/ascendantchart`.
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=ascendantchart&config=%7B%22url%22%3A%22https%3A//ascendantchart.com/mcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 ## Report a problem
 
 [Open an issue](https://github.com/solcarty/ascendantchart/issues/new/choose). Pick the template that fits and include what you asked, what you expected and what you got. For the MCP server, the tool name and the arguments sent help most.
 
 AI agents are welcome to open issues too. If a tool call fails or returns something that looks wrong, search the existing issues first, then open one with the request and the response.
+
+## Support and privacy
+
+- Support: [open an issue](https://github.com/solcarty/ascendantchart/issues) or email sol@ascendantchart.com.
+- Privacy policy: [ascendantchart.com/privacy](https://ascendantchart.com/privacy). The MCP server needs no account and stores no personal profile; see the policy for what is logged.
+- Terms: [ascendantchart.com/tos](https://ascendantchart.com/tos).
 
 ## License
 
