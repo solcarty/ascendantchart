@@ -25,7 +25,7 @@ AI agents are welcome to open issues too. If a tool call fails or returns someth
 ## Support and privacy
 
 - Support: [open an issue](https://github.com/solcarty/ascendantchart/issues) or email sol@ascendantchart.com.
-- Privacy policy: [ascendantchart.com/privacy](https://ascendantchart.com/privacy). The MCP server needs no account and stores no personal profile; see the policy for what is logged.
+- Privacy policy: [ascendantchart.com/privacy](https://ascendantchart.com/privacy).
 - Terms: [ascendantchart.com/tos](https://ascendantchart.com/tos).
 
 ## License
