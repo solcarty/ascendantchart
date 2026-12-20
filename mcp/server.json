@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.solcarty/ascendantchart",
+  "title": "Ascendant Chart",
+  "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
+  "websiteUrl": "https://ascendantchart.com/connect?utm_source=mcp-registry&utm_medium=directory",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ascendantchart.com/mcp"
+    }
+  ]
+}

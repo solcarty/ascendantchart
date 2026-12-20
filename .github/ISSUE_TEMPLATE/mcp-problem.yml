@@ -1,0 +1,30 @@
+name: MCP server problem
+description: A tool call failed, timed out or returned something wrong.
+labels: ["mcp"]
+body:
+  - type: input
+    id: client
+    attributes:
+      label: Client
+      description: Where you connected from, for example Claude, ChatGPT, Cursor or your own agent.
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: search, list_site_tools or run_site_tool (and the slug, for run_site_tool).
+  - type: textarea
+    id: request
+    attributes:
+      label: What was asked
+      description: The prompt or the arguments sent. Leave out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened
+      description: The error or response, and what you expected instead.
+    validations:
+      required: true

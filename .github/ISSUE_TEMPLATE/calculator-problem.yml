@@ -1,0 +1,18 @@
+name: Calculator or website problem
+description: A calculator on ascendantchart.com gave a wrong or confusing result, or a page broke.
+labels: ["website"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page
+      description: The address of the page or result.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened
+      description: What you saw and what you expected. If you checked against another source, say which.
+    validations:
+      required: true
