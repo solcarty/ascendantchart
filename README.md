@@ -19,6 +19,7 @@ Add `https://ascendantchart.com/mcp` as a remote MCP server (Streamable HTTP, no
 ## Listed in
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.solcarty/ascendantchart) (`io.github.solcarty/ascendantchart`)
+- [Glama](https://glama.ai/mcp/connectors/io.github.solcarty/ascendantchart)
 - [mcptry](https://mcptry.com/servers/io.github.solcarty/ascendantchart)
 - [Grok Build Directory](https://grok-build.directory/plugins/ascendant-chart)
 
