@@ -16,6 +16,12 @@ Add `https://ascendantchart.com/mcp` as a remote MCP server (Streamable HTTP, no
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=ascendantchart&config=%7B%22url%22%3A%22https%3A//ascendantchart.com/mcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 
+## Listed in
+
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.solcarty/ascendantchart) (`io.github.solcarty/ascendantchart`)
+- [mcptry](https://mcptry.com/servers/io.github.solcarty/ascendantchart)
+- [Grok Build Directory](https://grok-build.directory/plugins/ascendant-chart)
+
 ## Report a problem
 
 [Open an issue](https://github.com/solcarty/ascendantchart/issues/new/choose). Pick the template that fits and include what you asked, what you expected and what you got. For the MCP server, the tool name and the arguments sent help most.
