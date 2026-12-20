@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ascendantchart": {
+      "type": "http",
+      "url": "https://ascendantchart.com/mcp"
+    }
+  }
+}
