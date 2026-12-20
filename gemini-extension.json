@@ -1,0 +1,10 @@
+{
+  "name": "ascendantchart",
+  "version": "1.0.0",
+  "description": "Astrology calculators: birth chart, transits, synastry, Vedic, returns and astrocartography.",
+  "mcpServers": {
+    "ascendantchart": {
+      "httpUrl": "https://ascendantchart.com/mcp"
+    }
+  }
+}

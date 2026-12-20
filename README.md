@@ -10,6 +10,10 @@ This repository holds:
 
 The website's own code is not published.
 
+## Connect
+
+Add `https://ascendantchart.com/mcp` as a remote MCP server (Streamable HTTP, no sign-in). Steps for each client: [ascendantchart.com/connect](https://ascendantchart.com/connect). Gemini CLI: `gemini extensions install https://github.com/solcarty/ascendantchart`.
+
 ## Report a problem
 
 [Open an issue](https://github.com/solcarty/ascendantchart/issues/new/choose). Pick the template that fits and include what you asked, what you expected and what you got. For the MCP server, the tool name and the arguments sent help most.
