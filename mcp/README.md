@@ -1,5 +1,7 @@
 # Ascendant Chart MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-solcarty-ascendantchart-c445924e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-solcarty-ascendantchart-c445924e)
+
 | | |
 |---|---|
 | Endpoint | `https://ascendantchart.com/mcp` |
